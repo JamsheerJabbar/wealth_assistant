@@ -1,4 +1,4 @@
-"""Shared pytest fixtures for wealth-assistant."""
+"""Shared pytest fixtures for wealth_assistant."""
 
 from __future__ import annotations
 

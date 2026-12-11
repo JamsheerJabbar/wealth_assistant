@@ -18,8 +18,8 @@ States: `not started` | `in progress` | `done` | `blocked`.
 | E2E notepad → dashboard | done | |
 | README | done | |
 | Frontend build | done | Vite OK |
-| Standalone GitHub repo + PR | blocked | Host `gh` token cannot `createRepository`; awaiting empty private repo or alternate create path |
+| Standalone GitHub repo + PR | in progress | Pushing to JamsheerJabbar/wealth_assistant |
 
 ## Latest step
 
-Local Wealth Assistant tree ready at `/agent/repos/wealth-assistant` (renamed, tested). GitHub repo creation blocked by integration permissions.
+Pushing `main` stub and feature branch to https://github.com/JamsheerJabbar/wealth_assistant and opening PR.
